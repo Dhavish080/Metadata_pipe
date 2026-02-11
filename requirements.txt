@@ -1,0 +1,17 @@
+# Core dependencies
+flask>=3.0.0
+flask-cors>=4.0.0
+pillow>=10.3.0
+numpy>=1.26.0
+
+# PyTorch for Apple Silicon
+torch>=2.0.0
+
+# Transformers for vision models
+transformers>=4.40.0
+accelerate>=0.20.0
+huggingface-hub>=0.23.0
+
+# Additional utilities
+python-dotenv>=1.0.0
+werkzeug>=3.0.0
